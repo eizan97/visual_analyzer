@@ -1,1 +1,2 @@
+llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 streamlit>=1.57.0
